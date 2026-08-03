@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <img src="crais-logo-text-side-simple-blue.png" alt="crais" width="280" />
 </p>
 
